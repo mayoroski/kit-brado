@@ -1,6 +1,6 @@
 # Kit de Boas-vindas · Brado Seguros
 
-Página de onboarding de comunicação e marca da Brado Seguros. Reúne, num só lugar, tudo o que uma pessoa nova no time precisa para se apresentar com a identidade da Brado desde o primeiro dia:
+Página de onboarding de comunicação e marca da Brado Seguros. Reúne, num só lugar, tudo que você precisa para se apresentar com a identidade da Brado desde o primeiro dia:
 
 - Capas de LinkedIn (6 versões)
 - Assinatura de e-mail (pedido ao Marketing)
